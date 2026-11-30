@@ -1,0 +1,344 @@
+/* 1. Pengaturan dasar */
+:root {
+    --latar: #0b1020;
+    --panel: #121a2e;
+    --panel-terang: #17223a;
+    --garis: #293650;
+    --teks: #edf2ff;
+    --teks-redup: #aab6cd;
+    --aksen: #8b9bff;
+    --aksen-teal: #55d6c2;
+    --radius: 18px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+    max-width: 1100px;
+    width: 92%;
+    margin: 28px auto;
+    padding: 0;
+    color: var(--teks);
+    background: radial-gradient(ellipse at top left, #172444 0, var(--latar) 48%);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    line-height: 1.7;
+}
+h1, h2, h3 { color: var(--teks); line-height: 1.25; }
+h1 { font-size: 3.3rem; margin: 0 0 12px; letter-spacing: -1px; }
+h2 { font-size: 2rem; margin: 0 0 18px; }
+h3 { font-size: 1.12rem; margin: 0 0 10px; }
+p { color: var(--teks-redup); margin: 0 0 14px; }
+a { color: var(--aksen); transition: color .2s, background .2s, transform .2s; }
+a:hover { color: var(--aksen-teal); }
+hr { display: none; }
+
+/* 2. Header dan navigasi */
+header {
+    position: sticky;
+    top: 12px;
+    z-index: 10;
+    margin-bottom: 22px;
+    padding: 14px 18px;
+    border: 1px solid var(--garis);
+    border-radius: 16px;
+    background: rgba(18, 26, 46, .92);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, .18);
+    backdrop-filter: blur(14px);
+}
+nav ul, footer ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+}
+nav a {
+    display: block;
+    padding: 8px 13px;
+    border-radius: 10px;
+    color: #c4cde0;
+    font-size: .9rem;
+    font-weight: 650;
+    text-decoration: none;
+}
+nav a:hover { color: white; background: #263352; }
+
+/* 3. Bagian Beranda */
+#beranda {
+    position: relative;
+    overflow: hidden;
+    padding: 78px 68px;
+    text-align: left;
+    border: 1px solid var(--garis);
+    border-radius: 24px;
+    background: linear-gradient(135deg, rgba(26, 39, 68, .98), rgba(16, 24, 42, .98));
+    box-shadow: 0 20px 55px rgba(0, 0, 0, .2);
+}
+#beranda::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    right: -100px;
+    top: -115px;
+    border: 1px solid rgba(139, 155, 255, .22);
+    border-radius: 50%;
+    box-shadow: 0 0 0 28px rgba(139, 155, 255, .035), 0 0 0 58px rgba(85, 214, 194, .025);
+    pointer-events: none;
+}
+#beranda h1 { color: var(--aksen); max-width: 720px; }
+#beranda h2 { color: #d5def1; font-size: 1.45rem; font-weight: 550; }
+#beranda p { max-width: 650px; }
+#beranda .status-magang { color: var(--aksen-teal); font-size: .86rem; }
+.tombol {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    padding: 10px 17px;
+    border: 1px solid var(--garis);
+    border-radius: 10px;
+    background: #202c46;
+    color: var(--teks);
+    font: inherit;
+    font-size: .9rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform .2s, background .2s, border-color .2s;
+}
+.tombol:hover { transform: translateY(-2px); border-color: #6576c8; color: white; background: #293958; }
+.tombol-utama { border-color: transparent; background: linear-gradient(120deg, #7d8eff, #55cfc4); color: #10172a; }
+.tombol-utama:hover { color: #10172a; background: linear-gradient(120deg, #9aa7ff, #77e5d6); }
+
+/* 4. Tentang Saya: teks di kiri dan foto di kanan */
+#tentang {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(190px, 260px);
+    column-gap: 60px;
+    align-items: center;
+    margin-top: 22px;
+    padding: 48px;
+    border: 1px solid var(--garis);
+    border-radius: var(--radius);
+    background: linear-gradient(135deg, rgba(20, 30, 51, .98), rgba(15, 22, 39, .98));
+}
+#tentang h2 { grid-column: 1 / -1; }
+#tentang img {
+    grid-column: 2;
+    grid-row: 2 / span 2;
+    justify-self: end;
+    width: 245px;
+    max-width: 100%;
+    aspect-ratio: 4 / 5;
+    height: auto;
+    object-fit: cover;
+    padding: 8px;
+    border: 1px solid #384666;
+    border-radius: 20px;
+    background: #1b2742;
+    box-shadow: 0 16px 35px rgba(0, 0, 0, .24);
+}
+#tentang p { grid-column: 1; }
+#tentang b { color: var(--teks); }
+#tentang u { color: var(--aksen-teal); text-decoration-color: #55d6c2; text-underline-offset: 3px; }
+
+/* 5. Pendidikan */
+#pendidikan, #keahlian, #proyek, #kontak {
+    margin-top: 22px;
+    padding: 42px;
+    border: 1px solid var(--garis);
+    border-radius: var(--radius);
+    background: rgba(18, 26, 46, .94);
+}
+#pendidikan table { width: 100%; border-collapse: collapse; margin-top: 18px; overflow: hidden; }
+#pendidikan th, #pendidikan td { padding: 14px 16px; border: 1px solid var(--garis); text-align: left; }
+#pendidikan th { background: #202c46; color: #eaf0ff; font-weight: 700; }
+#pendidikan td { color: var(--teks-redup); background: rgba(255, 255, 255, .012); }
+#pendidikan tr:hover td { background: rgba(139, 155, 255, .055); }
+
+/* 6. Keahlian */
+#keahlian > p { margin-bottom: 18px; }
+#keahlian ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+#keahlian li {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 15px 16px;
+    border: 1px solid var(--garis);
+    border-radius: 14px;
+    background: var(--panel-terang);
+    color: #dce5f7;
+    font-weight: 650;
+}
+#keahlian .ikon-keahlian {
+    flex: 0 0 43px;
+    width: 43px;
+    height: 43px;
+    padding: 5px;
+    border-radius: 12px;
+    background: rgba(139, 155, 255, .14);
+    object-fit: contain;
+}
+
+/* 7. Proyek */
+#proyek > p { margin-bottom: 10px; }
+#proyek .info-proyek { color: var(--aksen-teal); font-size: .86rem; }
+#proyek article {
+    margin-top: 14px;
+    padding: 21px;
+    border: 1px solid var(--garis);
+    border-radius: 15px;
+    background: linear-gradient(130deg, #17223a, #131c30);
+    transition: transform .2s, border-color .2s;
+}
+#proyek article:hover { transform: translateY(-3px); border-color: #5969aa; }
+#proyek h3 { color: var(--aksen); }
+#proyek article p:last-child { margin-bottom: 0; }
+#proyek article a { display: inline-block; font-weight: 700; text-decoration: none; }
+#proyek article a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* 8. Kontak dan formulir */
+#kontak { background: linear-gradient(135deg, rgba(20, 30, 51, .98), rgba(15, 22, 39, .98)); }
+#kontak > p a { text-decoration: none; font-weight: 650; }
+#kontak form {
+    max-width: 720px;
+    margin-top: 25px;
+    padding: 32px;
+    border: 1px solid var(--garis);
+    border-radius: 16px;
+    background: rgba(7, 12, 24, .42);
+}
+#kontak form h1 { font-size: 1.55rem; letter-spacing: 0; }
+#kontak form h3 { font-size: .95rem; color: var(--teks-redup); font-weight: 500; }
+#kontak form label { display: inline-block; color: #d5def1; font-size: .9rem; font-weight: 650; }
+#kontak form input, #kontak form textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 7px;
+    padding: 12px 13px;
+    border: 1px solid #33415e;
+    border-radius: 9px;
+    outline: none;
+    background: #10182a;
+    color: var(--teks);
+    font: inherit;
+}
+#kontak form input:focus, #kontak form textarea:focus { border-color: var(--aksen); box-shadow: 0 0 0 3px rgba(139, 155, 255, .12); }
+#kontak form textarea { resize: vertical; }
+#kontak form small { color: var(--teks-redup); font-size: .78rem; }
+#kontak form button { width: 100%; }
+#kontak .pesan-form { margin: 12px 0 0; font-weight: 650; }
+
+/* 9. Footer */
+footer {
+    margin-top: 22px;
+    padding: 30px 42px;
+    border: 1px solid var(--garis);
+    border-radius: var(--radius);
+    background: #090e1b;
+}
+footer h3 { margin-top: 8px; color: var(--aksen-teal); }
+footer ul { justify-content: flex-start; margin: 10px 0 20px; gap: 8px 16px; }
+footer a { color: #c4cde0; text-decoration: none; font-size: .9rem; }
+footer a:hover { color: var(--aksen-teal); }
+footer p { margin: 22px 0 0; padding-top: 17px; border-top: 1px solid var(--garis); font-size: .82rem; }
+
+/* 10. Tampilan tablet dan ponsel */
+@media (max-width: 700px) {
+    body { width: 95%; margin: 12px auto; }
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.45rem; }
+    header { position: static; padding: 10px; }
+    nav ul { gap: 3px; }
+    nav a { padding: 7px 9px; font-size: .82rem; }
+    #beranda { padding: 34px 22px; }
+    #beranda h2 { font-size: 1.1rem; }
+    #tentang { grid-template-columns: 1fr; column-gap: 24px; padding: 24px; }
+    #tentang h2 { grid-column: 1; }
+    #tentang img { grid-column: 1; grid-row: auto; justify-self: start; width: 180px; margin-bottom: 12px; }
+    #tentang p { grid-column: 1; }
+    #pendidikan, #keahlian, #proyek, #kontak { padding: 24px; }
+    #kontak form { padding: 20px; }
+    footer { padding: 30px 22px; }
+    #keahlian ul { grid-template-columns: 1fr; }
+    #pendidikan th, #pendidikan td { padding: 10px 8px; font-size: .83rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; }
+}
+
+
+/* 11. Detail proyek */
+#proyek article button { margin-top: 3px; }
+#detailProyek {
+    width: 90%;
+    max-width: 620px;
+    padding: 0;
+    color: var(--teks);
+    border: 1px solid var(--garis);
+    border-radius: 18px;
+    background: #121a2e;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, .5);
+}
+#detailProyek::backdrop { background: rgba(3, 7, 18, .78); backdrop-filter: blur(4px); }
+.detail-proyek-isi { padding: 34px; }
+.detail-proyek-isi h2 { padding-right: 70px; color: var(--aksen); }
+.tombol-tutup { float: right; padding: 7px 10px; min-height: auto; }
+.petunjuk-aset { margin-top: 20px; padding: 16px; border: 1px solid var(--garis); border-radius: 12px; background: var(--panel-terang); }
+.petunjuk-aset strong { color: var(--aksen-teal); }
+.petunjuk-aset p { margin: 8px 0 0; }
+.petunjuk-aset code { color: var(--aksen); }
+
+
+/* 12. Pratinjau proyek dan tautan hasil */
+#proyek .kartu-proyek {
+    display: grid;
+    grid-template-columns: minmax(180px, 280px) minmax(0, 1fr);
+    gap: 22px;
+    align-items: center;
+}
+#proyek .gambar-proyek {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    border: 1px solid var(--garis);
+    border-radius: 12px;
+    background: #10182a;
+}
+#proyek .pratinjau-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(145deg, #173c48, #17223a 68%);
+    color: var(--aksen-teal);
+    font-size: 2rem;
+    font-weight: 800;
+}
+#proyek .label-proyek {
+    margin-bottom: 8px;
+    color: var(--aksen-teal);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+.catatan-proyek { font-size: .86rem; }
+#detailProyek a { text-decoration: none; }
+@media (max-width: 650px) {
+    #proyek .kartu-proyek { grid-template-columns: 1fr; gap: 15px; }
+    .detail-proyek-isi { padding: 22px; }
+}

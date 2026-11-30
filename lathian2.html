@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Luthfi Yusran Fadhilah</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+        <nav>
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang">Tentang Saya</a></li>
+                <li><a href="#pendidikan">Pendidikan</a></li>
+                <li><a href="#keahlian">Keahlian</a></li>
+                <li><a href="#proyek">Proyek</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section id="beranda">
+            <!--Css In Line-->
+            <h1 id="namaSaya">Luthfi Yusran Fadhilah</h1>
+            <h2 id="taglineSaya">MahaSigma &amp; Web Development Pemula</h2>
+            <p id="teksSambutan">Selamat datang ya di website portofolio pertama saya</p>
+            <p id="statusMagang" class="status-magang">Terbuka untuk magang</p>
+            <br>
+</section>
+        <hr>
+        <section id="tentang">
+            <h2>Tentang Saya</h2>
+            <img src="Gantengnya aku.jpeg" alt="Foto profil Luthfi" width="200">
+            <p>Halo!, Nama saya <b>Luthfi Yusran Fadhilah</b>. saya lahir <i>Di Bekasi</i>. Saya adalah seorang mahasigma tercool didunia,sekarang saya sedang mengambil jurusan <i>Pendidikan Ilmu Komputer </i> di Universitas Pendidikan Indonesia tercinta.</p>
+            <p>Saya sangat tertarik dengan web dan saat ini saya sedang belajar membuat website pertama saya menggunakan <u>HTML dasar</u>.</p>
+        </section>
+        <hr>
+        <section id="pendidikan">
+            <h2>Pendidikan</h2>
+            <table>
+                <tr>
+                    <th>Tingkat</th>
+                    <th>Nama Instansi</th>
+                    <th>Tahun</th>
+                </tr>
+                <tr>
+                    <td>PAUD</td>
+                    <td>PAUD Bina Ananda Cakung/Bekasi</td>
+                    <td>2012-2013</td>
+                </tr>
+                 <tr>
+                    <td>TK</td>
+                    <td>TK Harun Ar-Rasyid Bintara, Bekasi Barat</td>
+                    <td>2012-2013</td>
+                </tr>
+                 <tr>
+                    <td>SD</td>
+                    <td>SD Negeri 1 KOTA BEKASI</td>
+                    <td>2013-2019</td>
+                </tr>
+                 <tr>
+                    <td>SMP</td>
+                    <td>SMP Negeri 1 Bekasi Barat</td>
+                    <td>2019-2022</td>
+                </tr>
+                 <tr>
+                    <td>SMK</td>
+                    <td>SMK Negeri 1 Bekasi Barat</td>
+                    <td>2022-2025</td>
+                </tr>
+                <tr>
+                    <td>S1</td>
+                    <td>Universitas Pendidikan Indonesia</td>
+                    <td>2025 - Sekarang</td>
+                </tr>
+            </table>
+        </section>
+        <hr>
+        <section id="keahlian">
+            <h2>Keahlian</h2>
+            <p>Berikut adalah beberapa keahlian yang saya punya : </p>
+            <ul id="listKeahlian">
+                <li><img class="ikon-keahlian" src="html.svg" alt="">HTML Dasar</li>
+                <li><img class="ikon-keahlian" src="css.svg" alt="">CSS Dasar</li>
+                <li><img class="ikon-keahlian" src="javascript.svg" alt="">JavaScript Dasar</li>
+                <li><img class="ikon-keahlian" src="team.svg" alt="">Kerjasama Tim</li>
+            </ul>
+        </section>
+        <hr>
+        <section id="proyek">
+            <h2>Proyek</h2>
+            <p>Beberapa proyek sederhana yang pernah saya buat : </p>
+            <p id="infoProyek" class="info-proyek">Saya punya beberapa proyek dan keahlian.</p>
+            <article class="kartu-proyek">
+                <div class="gambar-proyek pratinjau-label" role="img" aria-label="Arsip proyek Laravel"><span>LARAVEL</span></div>
+                <div class="isi-kartu-proyek">
+                    <p class="label-proyek">ARSIP PROYEK</p>
+                    <h3>1. ProjectLaravel XI RPL</h3>
+                    <p>File proyek Laravel dalam format ZIP.</p>
+                    <p><button class="tombol tombol-utama" type="button" onclick="bukaDetailProyek('laravel')">Lihat Proyek</button></p>
+                </div>
+            </article>
+            <article class="kartu-proyek">
+                <div class="gambar-proyek pratinjau-label" role="img" aria-label="Arsip proyek kelompok dalam format ZIP"><span>ZIP</span></div>
+                <div class="isi-kartu-proyek">
+                    <p class="label-proyek">ARSIP PROYEK</p>
+                    <h3>2. Project Kelompok UKOM Tess</h3>
+                    <p>File proyek kelompok dalam format ZIP.</p>
+                    <p><button class="tombol tombol-utama" type="button" onclick="bukaDetailProyek('ukom')">Lihat Proyek</button></p>
+                </div>
+            </article>
+            <article class="kartu-proyek">
+                <div class="gambar-proyek pratinjau-label" role="img" aria-label="Arsip Aplikasi RW dalam format ZIP"><span>APLIKASI RW</span></div>
+                <div class="isi-kartu-proyek">
+                    <p class="label-proyek">ARSIP PROYEK</p>
+                    <h3>3. Aplikasi RW</h3>
+                    <p>File proyek Aplikasi RW dalam format ZIP.</p>
+                    <p><button class="tombol tombol-utama" type="button" onclick="bukaDetailProyek('rw')">Lihat Proyek</button></p>
+                </div>
+            </article>
+            <article class="kartu-proyek">
+                <div class="gambar-proyek pratinjau-label" role="img" aria-label="Arsip proyek Penjualan Trigger dalam format ZIP"><span>PENJUALAN</span></div>
+                <div class="isi-kartu-proyek">
+                    <p class="label-proyek">ARSIP PROYEK</p>
+                    <h3>4. Penjualan Trigger</h3>
+                    <p>File proyek Penjualan Trigger dalam format ZIP.</p>
+                    <p><button class="tombol tombol-utama" type="button" onclick="bukaDetailProyek('penjualan')">Lihat Proyek</button></p>
+                </div>
+            </article>
+            <article class="kartu-proyek">
+                <div class="gambar-proyek pratinjau-label" role="img" aria-label="Arsip UKOM Kasir dalam format ZIP"><span>UKOM KASIR</span></div>
+                <div class="isi-kartu-proyek">
+                    <p class="label-proyek">ARSIP PROYEK</p>
+                    <h3>5. UKOM Kasir</h3>
+                    <p>File proyek UKOM Kasir dalam format ZIP.</p>
+                    <p><button class="tombol tombol-utama" type="button" onclick="bukaDetailProyek('kasir')">Lihat Proyek</button></p>
+                </div>
+            </article>
+        </section>
+        <hr>
+        <section id="kontak">
+            <h2>Kontak</h2>
+            <p>Silahkan hubungi saya melalui kontak dibawah ini atau isi formulir yang sudah saya kerjakan.</p>
+            <p>Email: anomaly@upi.edu</p>
+            <p>WhatsApp: <a href="https://wa.me/6285770227957/" target="_blank" rel="noopener noreferrer">085770227957</a></p>
+            <br>
+
+            <h3>Kirim Pesan</h3>
+            <form id="formKontak">
+                <h1><b>Butuh Bantuan?</b></h1>
+                <h3>Kirim pesan atau pertanyaanmu ke kami yuk!</h3>
+                <h3>Silahkan isi form dibawah ini yaa</h3>
+                <p>
+                    <label for="date">Tanggal:</label><br>
+                    <input type="date" id="date" name="tanggal">
+                </p>
+                <p>
+                    <label for="email">Alamat Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="Masukkan email kamu">
+                </p>
+                <p>
+                    <label for="pesan">Pesan/Pertanyaan:</label><br>
+                    <textarea id="pesan" name="pesan" rows="4" cols="30" placeholder="Tulis pesan/pertanyaanmu"></textarea>
+                    <small id="jumlahKarakter">0 karakter</small>
+                </p>
+
+                <button class="tombol tombol-utama" type="submit">Kirim pesan ke Luthfi</button>
+                <p id="pesanForm" class="pesan-form" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+    <dialog id="detailProyek" aria-labelledby="judulDetailProyek">
+        <div class="detail-proyek-isi">
+            <button class="tombol tombol-tutup" type="button" onclick="tutupDetailProyek()" aria-label="Tutup detail proyek">Tutup ✕</button>
+            <h2 id="judulDetailProyek">Detail Proyek</h2>
+            <p id="deskripsiDetailProyek"></p>
+            <p id="catatanDetailProyek" class="catatan-proyek">File akan diunduh ke perangkat kamu.</p>
+            <p><a id="tautanDetailProyek" class="tombol tombol-utama" href="proyek/ProjectLaravelXIRPL.zip" download="ProjectLaravelXIRPL.zip">Unduh file proyek (.zip)</a></p>
+        </div>
+    </dialog>
+    <footer>
+        <h3>Navigasi Cepat</h3>
+        <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#tentang">Tentang</a></li>
+            <li><a href="#pendidikan">Pendidikan</a></li>
+            <li><a href="#proyek">Proyek</a></li>
+             <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <h3>Media Sosial</h3>
+        <ul>
+            <li><a href="https://www.instagram.com/lushbrake/?hl=en" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+            <li><a href="https://linkedin.com/in/spongebobs" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+
+        <p id="teksHakCipta"><b>&copy; 2026 Luthfi Yusran Fadhilah. Semua hak cipta dilindungi.</b></p>
+    </footer>
+</body>
+</html>
